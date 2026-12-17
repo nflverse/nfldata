@@ -47,6 +47,18 @@ jobs:
           ))
           # Load data in nfldata repo
           repo_data <- readRDS("data/games.rds")
+          # Clean values before comparing, so a clean release equals clean repo
+          # data. Missing values are NA, not "": roof of retractable stadiums
+          # until game day, surface of some games since 2022. No stray spaces
+          # ("grass " in 2021). Same valid roofs as nflreadr::load_schedules().
+          repo_data <- dplyr::mutate(
+            repo_data,
+            dplyr::across(c(roof, surface), \(x) dplyr::na_if(trimws(x), "")),
+            roof = dplyr::if_else(
+              roof %in% c("closed", "dome", "outdoors", "open", "retractable"),
+              roof, NA_character_
+            )
+          )
           # The workflow should only trigger if the data changed but it doesn't hurt
           # to make sure we only update the data if the comparison shows that something
           # really has changed
