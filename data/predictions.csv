@@ -2167,8 +2167,8 @@ game_id,screen_name,prediction
 2026_01_ATL_PIT,Robert Sasso,72
 2026_01_ATL_PIT,Roe Henson,75
 2026_01_ATL_PIT,Roman Torres,65
-2026_01_ATL_PIT,Ron Marmalefsky,50
 2026_01_ATL_PIT,Ron Marmalefsky,56
+2026_01_ATL_PIT,Ron Marmalefsky,50
 2026_01_ATL_PIT,Ruben Flores,66
 2026_01_ATL_PIT,Ryan Sarti,55
 2026_01_ATL_PIT,Sam Brothers,79
@@ -2263,8 +2263,8 @@ game_id,screen_name,prediction
 2026_01_NYJ_TEN,Craig Schallert,59
 2026_01_NYJ_TEN,Cristian Felipe,50
 2026_01_NYJ_TEN,Dakota Kitchens,53
-2026_01_NYJ_TEN,Daniel ,64
 2026_01_NYJ_TEN,Daniel ,48
+2026_01_NYJ_TEN,Daniel ,64
 2026_01_NYJ_TEN,Daniel ,52
 2026_01_NYJ_TEN,Daniel Nebenführ,50
 2026_01_NYJ_TEN,Danny Gardner,50
@@ -6594,8 +6594,8 @@ game_id,screen_name,prediction
 2026_02_WAS_DAL,Chris Hellings,57
 2026_02_WAS_DAL,Connor McCormack,77
 2026_02_WAS_DAL,Craig Schallert,62
-2026_02_WAS_DAL,Daniel ,67
 2026_02_WAS_DAL,Daniel ,66
+2026_02_WAS_DAL,Daniel ,67
 2026_02_WAS_DAL,Daniel ,62
 2026_02_WAS_DAL,Danny Gardner,60
 2026_02_WAS_DAL,Darren Knowles,67
@@ -7644,8 +7644,8 @@ game_id,screen_name,prediction
 2026_03_LAC_BUF,Chris Hellings,81
 2026_03_LAC_BUF,Connor McCormack,89
 2026_03_LAC_BUF,Craig Schallert,69
-2026_03_LAC_BUF,Daniel ,70
 2026_03_LAC_BUF,Daniel ,77
+2026_03_LAC_BUF,Daniel ,70
 2026_03_LAC_BUF,Daniel ,73
 2026_03_LAC_BUF,Danny Gardner,68
 2026_03_LAC_BUF,Dante Reigns,100
@@ -9455,8 +9455,8 @@ game_id,screen_name,prediction
 2026_03_ARI_SF,Connor McCormack,90
 2026_03_ARI_SF,Craig Schallert,73
 2026_03_ARI_SF,Daniel ,77
-2026_03_ARI_SF,Daniel ,69
 2026_03_ARI_SF,Daniel ,87
+2026_03_ARI_SF,Daniel ,69
 2026_03_ARI_SF,Danny Gardner,86
 2026_03_ARI_SF,Dante Reigns,100
 2026_03_ARI_SF,Darren Knowles,85
@@ -10472,8 +10472,8 @@ game_id,screen_name,prediction
 2026_03_PHI_CHI,Connor McCormack,15
 2026_03_PHI_CHI,Craig Schallert,31
 2026_03_PHI_CHI,Daniel ,36
-2026_03_PHI_CHI,Daniel ,35
 2026_03_PHI_CHI,Daniel ,38
+2026_03_PHI_CHI,Daniel ,35
 2026_03_PHI_CHI,Danny Gardner,9
 2026_03_PHI_CHI,Dante Reigns,100
 2026_03_PHI_CHI,Darren Knowles,32
@@ -16231,8 +16231,8 @@ game_id,screen_name,prediction
 2026_05_BAL_ATL,Chris Hellings,47
 2026_05_BAL_ATL,Connor McCormack,48
 2026_05_BAL_ATL,Craig Schallert,57
-2026_05_BAL_ATL,Daniel ,46
 2026_05_BAL_ATL,Daniel ,64
+2026_05_BAL_ATL,Daniel ,46
 2026_05_BAL_ATL,Daniel ,57
 2026_05_BAL_ATL,Danny Gardner,57
 2026_05_BAL_ATL,Dante Reigns,50
@@ -19210,8 +19210,8 @@ game_id,screen_name,prediction
 2026_07_NE_CHI,Chris Hellings,57
 2026_07_NE_CHI,Connor McCormack,56
 2026_07_NE_CHI,Craig Schallert,56
-2026_07_NE_CHI,Daniel ,56
 2026_07_NE_CHI,Daniel ,37
+2026_07_NE_CHI,Daniel ,56
 2026_07_NE_CHI,Daniel ,59
 2026_07_NE_CHI,Danny Gardner,50
 2026_07_NE_CHI,Darren Knowles,59
@@ -21763,8 +21763,8 @@ game_id,screen_name,prediction
 2026_08_CAR_GB,Chris Hellings,64
 2026_08_CAR_GB,Connor McCormack,56
 2026_08_CAR_GB,Craig Schallert,68
-2026_08_CAR_GB,Daniel ,65
 2026_08_CAR_GB,Daniel ,60
+2026_08_CAR_GB,Daniel ,65
 2026_08_CAR_GB,Daniel ,100
 2026_08_CAR_GB,Danny Gardner,50
 2026_08_CAR_GB,Darren Knowles,63
@@ -22648,8 +22648,8 @@ game_id,screen_name,prediction
 2026_08_IND_JAX,Chris Hellings,79
 2026_08_IND_JAX,Connor McCormack,92
 2026_08_IND_JAX,Craig Schallert,71
-2026_08_IND_JAX,Daniel ,84
 2026_08_IND_JAX,Daniel ,83
+2026_08_IND_JAX,Daniel ,84
 2026_08_IND_JAX,Daniel ,85
 2026_08_IND_JAX,Danny Gardner,50
 2026_08_IND_JAX,Darren Knowles,82
@@ -23345,8 +23345,8 @@ game_id,screen_name,prediction
 2026_08_LAC_LA,Connor McCormack,78
 2026_08_LAC_LA,Craig Schallert,66
 2026_08_LAC_LA,Daniel ,74
-2026_08_LAC_LA,Daniel ,69
 2026_08_LAC_LA,Daniel ,86
+2026_08_LAC_LA,Daniel ,69
 2026_08_LAC_LA,Danny Gardner,79
 2026_08_LAC_LA,Darren Knowles,82
 2026_08_LAC_LA,David Desroches,71
@@ -23870,8 +23870,8 @@ game_id,screen_name,prediction
 2026_08_PHI_WAS,Connor McCormack,55
 2026_08_PHI_WAS,Craig Schallert,61
 2026_08_PHI_WAS,Daniel ,65
-2026_08_PHI_WAS,Daniel ,76
 2026_08_PHI_WAS,Daniel ,69
+2026_08_PHI_WAS,Daniel ,76
 2026_08_PHI_WAS,Danny Gardner,62
 2026_08_PHI_WAS,Darren Knowles,67
 2026_08_PHI_WAS,David Desroches,65
@@ -24566,8 +24566,8 @@ game_id,screen_name,prediction
 2026_09_DEN_CAR,Connor McCormack,35
 2026_09_DEN_CAR,Craig Schallert,41
 2026_09_DEN_CAR,Daniel ,38
-2026_09_DEN_CAR,Daniel ,50
 2026_09_DEN_CAR,Daniel ,56
+2026_09_DEN_CAR,Daniel ,50
 2026_09_DEN_CAR,Danny Gardner,38
 2026_09_DEN_CAR,Darren Knowles,41
 2026_09_DEN_CAR,David Desroches,52
@@ -25072,8 +25072,8 @@ game_id,screen_name,prediction
 2026_09_DET_MIA,Chris Hellings,18
 2026_09_DET_MIA,Connor McCormack,14
 2026_09_DET_MIA,Craig Schallert,33
-2026_09_DET_MIA,Daniel ,26
 2026_09_DET_MIA,Daniel ,50
+2026_09_DET_MIA,Daniel ,26
 2026_09_DET_MIA,Daniel ,0
 2026_09_DET_MIA,Danny Gardner,19
 2026_09_DET_MIA,Darren Knowles,22
@@ -25241,8 +25241,8 @@ game_id,screen_name,prediction
 2026_09_CLE_NO,Chris Hellings,58
 2026_09_CLE_NO,Connor McCormack,48
 2026_09_CLE_NO,Craig Schallert,57
-2026_09_CLE_NO,Daniel ,70
 2026_09_CLE_NO,Daniel ,55
+2026_09_CLE_NO,Daniel ,70
 2026_09_CLE_NO,Daniel ,50
 2026_09_CLE_NO,Danny Gardner,62
 2026_09_CLE_NO,Darren Knowles,58
@@ -25411,8 +25411,8 @@ game_id,screen_name,prediction
 2026_09_NYG_PHI,Connor McCormack,24
 2026_09_NYG_PHI,Craig Schallert,45
 2026_09_NYG_PHI,Daniel ,41
-2026_09_NYG_PHI,Daniel ,25
 2026_09_NYG_PHI,Daniel ,50
+2026_09_NYG_PHI,Daniel ,25
 2026_09_NYG_PHI,Danny Gardner,40
 2026_09_NYG_PHI,Darren Knowles,41
 2026_09_NYG_PHI,David Desroches,42
@@ -25580,8 +25580,8 @@ game_id,screen_name,prediction
 2026_09_LA_WAS,Connor McCormack,42
 2026_09_LA_WAS,Craig Schallert,38
 2026_09_LA_WAS,Daniel ,16
-2026_09_LA_WAS,Daniel ,50
 2026_09_LA_WAS,Daniel ,35
+2026_09_LA_WAS,Daniel ,50
 2026_09_LA_WAS,Danny Gardner,27
 2026_09_LA_WAS,Darren Knowles,27
 2026_09_LA_WAS,David Desroches,33
@@ -26086,9 +26086,9 @@ game_id,screen_name,prediction
 2026_09_ARI_SEA,Chris Hellings,82
 2026_09_ARI_SEA,Connor McCormack,95
 2026_09_ARI_SEA,Craig Schallert,74
-2026_09_ARI_SEA,Daniel ,50
 2026_09_ARI_SEA,Daniel ,100
 2026_09_ARI_SEA,Daniel ,82
+2026_09_ARI_SEA,Daniel ,50
 2026_09_ARI_SEA,Danny Gardner,50
 2026_09_ARI_SEA,Darren Knowles,81
 2026_09_ARI_SEA,David Desroches,85
@@ -26424,8 +26424,8 @@ game_id,screen_name,prediction
 2026_09_TB_CHI,Chris Hellings,80
 2026_09_TB_CHI,Connor McCormack,90
 2026_09_TB_CHI,Craig Schallert,67
-2026_09_TB_CHI,Daniel ,50
 2026_09_TB_CHI,Daniel ,77
+2026_09_TB_CHI,Daniel ,50
 2026_09_TB_CHI,Daniel ,74
 2026_09_TB_CHI,Danny Gardner,81
 2026_09_TB_CHI,Darren Knowles,72
@@ -29778,8 +29778,8 @@ game_id,screen_name,prediction
 2026_11_TEN_DAL,Chris Hellings,76
 2026_11_TEN_DAL,Connor McCormack,50
 2026_11_TEN_DAL,Craig Schallert,72
-2026_11_TEN_DAL,Daniel ,76
 2026_11_TEN_DAL,Daniel ,65
+2026_11_TEN_DAL,Daniel ,76
 2026_11_TEN_DAL,Danny Gardner,60
 2026_11_TEN_DAL,Darren Knowles,83
 2026_11_TEN_DAL,David Desroches,78
@@ -34070,8 +34070,8 @@ game_id,screen_name,prediction
 2026_13_JAX_CHI,Chris Freiman,63
 2026_13_JAX_CHI,Chris Hellings,66
 2026_13_JAX_CHI,Craig Schallert,65
-2026_13_JAX_CHI,Daniel ,59
 2026_13_JAX_CHI,Daniel ,65
+2026_13_JAX_CHI,Daniel ,59
 2026_13_JAX_CHI,Danny Gardner,50
 2026_13_JAX_CHI,Darren Knowles,58
 2026_13_JAX_CHI,David Desroches,72
@@ -34662,8 +34662,8 @@ game_id,screen_name,prediction
 2026_13_LAC_TB,Chris Freiman,77
 2026_13_LAC_TB,Chris Hellings,67
 2026_13_LAC_TB,Craig Schallert,71
-2026_13_LAC_TB,Daniel ,87
 2026_13_LAC_TB,Daniel ,72
+2026_13_LAC_TB,Daniel ,87
 2026_13_LAC_TB,Danny Gardner,50
 2026_13_LAC_TB,Darren Knowles,72
 2026_13_LAC_TB,David Desroches,77
@@ -36762,8 +36762,8 @@ game_id,screen_name,prediction
 2026_14_CHI_MIA,Chris Hellings,18
 2026_14_CHI_MIA,Connor McCormack,0
 2026_14_CHI_MIA,Craig Schallert,22
-2026_14_CHI_MIA,Daniel ,9
 2026_14_CHI_MIA,Daniel ,0
+2026_14_CHI_MIA,Daniel ,9
 2026_14_CHI_MIA,Danny Gardner,0
 2026_14_CHI_MIA,Darren Knowles,3
 2026_14_CHI_MIA,David Desroches,8
@@ -38446,8 +38446,8 @@ game_id,screen_name,prediction
 2026_15_CHI_BUF,Chris Hellings,61
 2026_15_CHI_BUF,Connor McCormack,54
 2026_15_CHI_BUF,Craig Schallert,68
-2026_15_CHI_BUF,Daniel ,43
 2026_15_CHI_BUF,Daniel ,63
+2026_15_CHI_BUF,Daniel ,43
 2026_15_CHI_BUF,Danny Gardner,50
 2026_15_CHI_BUF,Darren Knowles,65
 2026_15_CHI_BUF,Dave Motz,50
