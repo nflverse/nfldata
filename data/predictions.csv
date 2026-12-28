@@ -1513,8 +1513,8 @@ game_id,screen_name,prediction
 2026_01_BAL_IND,Craig Schallert,44
 2026_01_BAL_IND,Cristian Felipe,50
 2026_01_BAL_IND,Dakota Kitchens,25
-2026_01_BAL_IND,Daniel ,26
 2026_01_BAL_IND,Daniel ,42
+2026_01_BAL_IND,Daniel ,26
 2026_01_BAL_IND,Daniel ,37
 2026_01_BAL_IND,Daniel Nebenführ,50
 2026_01_BAL_IND,Danny Gardner,50
@@ -2514,8 +2514,8 @@ game_id,screen_name,prediction
 2026_01_ARI_LAC,Cristian Felipe,50
 2026_01_ARI_LAC,Dakota Kitchens,100
 2026_01_ARI_LAC,Daniel ,80
-2026_01_ARI_LAC,Daniel ,80
 2026_01_ARI_LAC,Daniel ,89
+2026_01_ARI_LAC,Daniel ,80
 2026_01_ARI_LAC,Daniel Nebenführ,50
 2026_01_ARI_LAC,Danny Gardner,100
 2026_01_ARI_LAC,Darren Knowles,88
@@ -2545,8 +2545,8 @@ game_id,screen_name,prediction
 2026_01_ARI_LAC,George K,84
 2026_01_ARI_LAC,Gonçalo Pina,85
 2026_01_ARI_LAC,Grant Kintner,100
-2026_01_ARI_LAC,Griffin Shelor,56
 2026_01_ARI_LAC,Griffin Shelor,50
+2026_01_ARI_LAC,Griffin Shelor,56
 2026_01_ARI_LAC,Hailey Rivard,100
 2026_01_ARI_LAC,Heitor Costard,74
 2026_01_ARI_LAC,Hiro Boitelle,80
@@ -3569,8 +3569,8 @@ game_id,screen_name,prediction
 2026_01_DAL_NYG,Jack Tuohy,37
 2026_01_DAL_NYG,Jacob Kaye,16
 2026_01_DAL_NYG,Jacob Thompson,50
-2026_01_DAL_NYG,Jake ,91
 2026_01_DAL_NYG,Jake ,44
+2026_01_DAL_NYG,Jake ,91
 2026_01_DAL_NYG,Jake Flynn,32
 2026_01_DAL_NYG,Jake Ford,40
 2026_01_DAL_NYG,James Latini,40
@@ -4036,8 +4036,8 @@ game_id,screen_name,prediction
 2026_02_DET_BUF,Cristian Felipe,50
 2026_02_DET_BUF,Dakota Kitchens,68
 2026_02_DET_BUF,Daniel ,60
-2026_02_DET_BUF,Daniel ,71
 2026_02_DET_BUF,Daniel ,74
+2026_02_DET_BUF,Daniel ,71
 2026_02_DET_BUF,Daniel Nebenführ,50
 2026_02_DET_BUF,Danny Gardner,65
 2026_02_DET_BUF,Darren Knowles,69
@@ -4295,8 +4295,8 @@ game_id,screen_name,prediction
 2026_02_CAR_ATL,Chris Hellings,34
 2026_02_CAR_ATL,Connor McCormack,46
 2026_02_CAR_ATL,Craig Schallert,48
-2026_02_CAR_ATL,Daniel ,49
 2026_02_CAR_ATL,Daniel ,46
+2026_02_CAR_ATL,Daniel ,49
 2026_02_CAR_ATL,Daniel ,4
 2026_02_CAR_ATL,Danny Gardner,30
 2026_02_CAR_ATL,Darren Knowles,37
@@ -7223,8 +7223,8 @@ game_id,screen_name,prediction
 2026_02_NYG_LA,Connor McCormack,64
 2026_02_NYG_LA,Craig Schallert,62
 2026_02_NYG_LA,Daniel ,75
-2026_02_NYG_LA,Daniel ,65
 2026_02_NYG_LA,Daniel ,64
+2026_02_NYG_LA,Daniel ,65
 2026_02_NYG_LA,Danny Gardner,62
 2026_02_NYG_LA,Dante Reigns,100
 2026_02_NYG_LA,Darren Knowles,84
@@ -13205,8 +13205,8 @@ game_id,screen_name,prediction
 2026_04_DEN_SF,Connor McCormack,53
 2026_04_DEN_SF,Craig Schallert,55
 2026_04_DEN_SF,Daniel ,52
-2026_04_DEN_SF,Daniel ,55
 2026_04_DEN_SF,Daniel ,34
+2026_04_DEN_SF,Daniel ,55
 2026_04_DEN_SF,Danny Gardner,57
 2026_04_DEN_SF,Darren Knowles,59
 2026_04_DEN_SF,Darryl Sheppard,56
@@ -13984,8 +13984,8 @@ game_id,screen_name,prediction
 2026_05_PHI_JAX,Chris Hellings,74
 2026_05_PHI_JAX,Connor McCormack,89
 2026_05_PHI_JAX,Craig Schallert,70
-2026_05_PHI_JAX,Daniel ,83
 2026_05_PHI_JAX,Daniel ,78
+2026_05_PHI_JAX,Daniel ,83
 2026_05_PHI_JAX,Daniel ,75
 2026_05_PHI_JAX,Danny Gardner,60
 2026_05_PHI_JAX,Dante Reigns,50
@@ -15668,8 +15668,8 @@ game_id,screen_name,prediction
 2026_05_DEN_LAC,Connor McCormack,31
 2026_05_DEN_LAC,Craig Schallert,42
 2026_05_DEN_LAC,Daniel ,55
-2026_05_DEN_LAC,Daniel ,40
 2026_05_DEN_LAC,Daniel ,30
+2026_05_DEN_LAC,Daniel ,40
 2026_05_DEN_LAC,Danny Gardner,35
 2026_05_DEN_LAC,Dante Reigns,50
 2026_05_DEN_LAC,Darren Knowles,35
@@ -15856,8 +15856,8 @@ game_id,screen_name,prediction
 2026_05_DET_ARI,Connor McCormack,14
 2026_05_DET_ARI,Craig Schallert,40
 2026_05_DET_ARI,Daniel ,35
-2026_05_DET_ARI,Daniel ,17
 2026_05_DET_ARI,Daniel ,31
+2026_05_DET_ARI,Daniel ,17
 2026_05_DET_ARI,Danny Gardner,42
 2026_05_DET_ARI,Dante Reigns,50
 2026_05_DET_ARI,Darren Knowles,29
@@ -16043,8 +16043,8 @@ game_id,screen_name,prediction
 2026_05_SF_SEA,Chris Hellings,57
 2026_05_SF_SEA,Connor McCormack,51
 2026_05_SF_SEA,Craig Schallert,60
-2026_05_SF_SEA,Daniel ,55
 2026_05_SF_SEA,Daniel ,74
+2026_05_SF_SEA,Daniel ,55
 2026_05_SF_SEA,Daniel ,66
 2026_05_SF_SEA,Danny Gardner,45
 2026_05_SF_SEA,Dante Reigns,50
@@ -17257,8 +17257,8 @@ game_id,screen_name,prediction
 2026_06_BAL_CLE,Matthew Worth,0
 2026_06_BAL_CLE,Matthias ,31
 2026_06_BAL_CLE,Matthias S,21
-2026_06_BAL_CLE,McCade Pearson,50
 2026_06_BAL_CLE,McCade Pearson,41
+2026_06_BAL_CLE,McCade Pearson,50
 2026_06_BAL_CLE,michael jentsch,41
 2026_06_BAL_CLE,Michael Marsh,39
 2026_06_BAL_CLE,Michele Hall,38
@@ -21212,8 +21212,8 @@ game_id,screen_name,prediction
 2026_07_LA_LV,Chris Hellings,46
 2026_07_LA_LV,Connor McCormack,39
 2026_07_LA_LV,Craig Schallert,41
-2026_07_LA_LV,Daniel ,40
 2026_07_LA_LV,Daniel ,17
+2026_07_LA_LV,Daniel ,40
 2026_07_LA_LV,Daniel ,40
 2026_07_LA_LV,Danny Gardner,46
 2026_07_LA_LV,Darren Knowles,32
@@ -23694,8 +23694,8 @@ game_id,screen_name,prediction
 2026_08_NE_MIA,Chris Hellings,27
 2026_08_NE_MIA,Connor McCormack,16
 2026_08_NE_MIA,Craig Schallert,29
-2026_08_NE_MIA,Daniel ,16
 2026_08_NE_MIA,Daniel ,26
+2026_08_NE_MIA,Daniel ,16
 2026_08_NE_MIA,Daniel ,27
 2026_08_NE_MIA,Danny Gardner,0
 2026_08_NE_MIA,Darren Knowles,19
@@ -25241,8 +25241,8 @@ game_id,screen_name,prediction
 2026_09_CLE_NO,Chris Hellings,58
 2026_09_CLE_NO,Connor McCormack,48
 2026_09_CLE_NO,Craig Schallert,57
-2026_09_CLE_NO,Daniel ,55
 2026_09_CLE_NO,Daniel ,70
+2026_09_CLE_NO,Daniel ,55
 2026_09_CLE_NO,Daniel ,50
 2026_09_CLE_NO,Danny Gardner,62
 2026_09_CLE_NO,Darren Knowles,58
@@ -27321,8 +27321,8 @@ game_id,screen_name,prediction
 2026_10_HOU_CLE,Johnathen Adair,50
 2026_10_HOU_CLE,Jonah Rockey,33
 2026_10_HOU_CLE,Jonathan Schlussel,32
-2026_10_HOU_CLE,Jonathan Strout,54
 2026_10_HOU_CLE,Jonathan Strout,86
+2026_10_HOU_CLE,Jonathan Strout,54
 2026_10_HOU_CLE,Joseph Bryan,33
 2026_10_HOU_CLE,Josh Portnoy,34
 2026_10_HOU_CLE,Joshua Rode,35
@@ -28786,8 +28786,8 @@ game_id,screen_name,prediction
 2026_10_PIT_CIN,Connor McCormack,57
 2026_10_PIT_CIN,Craig Schallert,70
 2026_10_PIT_CIN,Dakarter Payton,0
-2026_10_PIT_CIN,Daniel ,81
 2026_10_PIT_CIN,Daniel ,67
+2026_10_PIT_CIN,Daniel ,81
 2026_10_PIT_CIN,Danny Gardner,65
 2026_10_PIT_CIN,Darren Knowles,69
 2026_10_PIT_CIN,David Desroches,69
@@ -29022,8 +29022,8 @@ game_id,screen_name,prediction
 2026_10_LAC_BAL,Luís Guilherme Fernandes Pereira,50
 2026_10_LAC_BAL,Luke ,60
 2026_10_LAC_BAL,Luke McCormick,0
-2026_10_LAC_BAL,Luke Nelson,41
 2026_10_LAC_BAL,Luke Nelson,98
+2026_10_LAC_BAL,Luke Nelson,41
 2026_10_LAC_BAL,Luke Vacca,65
 2026_10_LAC_BAL,Manuel Gil,50
 2026_10_LAC_BAL,Mark Hejduk,65
@@ -31237,8 +31237,8 @@ game_id,screen_name,prediction
 2026_12_GB_LA,Chris Hellings,40
 2026_12_GB_LA,Connor McCormack,47
 2026_12_GB_LA,Craig Schallert,67
-2026_12_GB_LA,Daniel ,43
 2026_12_GB_LA,Daniel ,51
+2026_12_GB_LA,Daniel ,43
 2026_12_GB_LA,Danny Gardner,50
 2026_12_GB_LA,Darren Knowles,54
 2026_12_GB_LA,David Desroches,55
