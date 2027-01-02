@@ -43,7 +43,7 @@ Data begins with the 2000 season, does not include picks from the supplemental d
    - If `position` is `NA`, this will be also.
 - `category`: The category of position the player plays in.
    - For offense, this can be `OL`, `QB`, `RB`, `TE`, or `WR`.
-   - For defense, this can be `DB`, `DL`, `ED` (edge), or `LB`. Note that `ED` is only used from 2019 forward.
+   - For defense, this can be `DB`, `DL`, or `LB`.
    - For special teams, this can be `K`, `KR`, `LS`, `P`, or `ST` (generic special teams).
    - If `position` is `NA`, this will be also.
 - `position`: The NFL position the selected player plays as reported by Pro Football Reference. If `NA`, Pro Football Reference did not record a position.
